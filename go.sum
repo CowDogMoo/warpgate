@@ -83,8 +83,8 @@ github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.14 h1:yp9x98m1JqB3V/pQkfa+0uzyu9C
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.14/go.mod h1:OWqBN2lc37Pd1XDcBtl2l+vfgKrnfVM2vStOSCCI608=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.4 h1:8nd0CNeZIyU1OwjELV2TwWx8SFASU6BYnA5aVqq4BZo=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.4/go.mod h1:3s08A81C+mVDIHTNcIyjLyPDRJsdw2J+/CV0rZgbHCE=
-github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.2 h1:JohP9To4S31937ChcN87LOGGHWcv/lQ8B96XKUbmV30=
-github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.2/go.mod h1:JbB+shRXmk18Y4V+GnOzGWFkIjA8ZfGSgtPUgs4X+7E=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.351.0 h1:TnUgBWOrZDV3Uw44f7nMrv0GwU3bF2+mnmnPLUiNKSI=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.351.0/go.mod h1:JbB+shRXmk18Y4V+GnOzGWFkIjA8ZfGSgtPUgs4X+7E=
 github.com/aws/aws-sdk-go-v2/service/iam v1.68.2 h1:hOvJLvvQbpESan2WyKyixiwt5tvytBB51ZjI7Kt5HSA=
 github.com/aws/aws-sdk-go-v2/service/iam v1.68.2/go.mod h1:s0aublssLG22R4Ovy0zGyhqyz2TmIPU+rUInf7dhLNQ=
 github.com/aws/aws-sdk-go-v2/service/imagebuilder v1.70.2 h1:M4Yj7AhRM6rw8l1Cotb+lYKttwiFxrqTWsioUUnYlOk=
@@ -97,8 +97,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.14 h1:+uYcwTJB
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.14/go.mod h1:POa4UPRV0vUNxPl2brT7/TmPHsFZvKP86DT0eTxV9C4=
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.14 h1:CWUq3u37DMC2zmYrGcDB/z/jwhzM1Te/+Jcdif2ruH4=
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.14/go.mod h1:LVGrFyfnwjZAySQFrjb+RcFomBHFgzwR+b5FVrPpcnI=
-github.com/aws/aws-sdk-go-v2/service/s3 v1.116.2 h1:ueJDp7iBzU4PPo+kRHdkgAXWQ0MNELoebDHSnPinVWg=
-github.com/aws/aws-sdk-go-v2/service/s3 v1.116.2/go.mod h1:AJxrBhiUkirKaX6X4SwyQQYcYy66zrcpAKrhvevekWY=
+github.com/aws/aws-sdk-go-v2/service/s3 v1.117.0 h1:NFkhhMGBWcXIG/WbJh9rH/aEf0fr6F4ZvG3kfKQiQ5I=
+github.com/aws/aws-sdk-go-v2/service/s3 v1.117.0/go.mod h1:AJxrBhiUkirKaX6X4SwyQQYcYy66zrcpAKrhvevekWY=
 github.com/aws/aws-sdk-go-v2/service/signin v1.14.2 h1:jY6/9VqXDU4CBpd4RkG12VvbOWKEP3jNo5wZnz1rFSE=
 github.com/aws/aws-sdk-go-v2/service/signin v1.14.2/go.mod h1:InhTMDzNCNRSILLyYU2jepaIzKRK/Oj0QaKwJeCVWcA=
 github.com/aws/aws-sdk-go-v2/service/ssm v1.84.2 h1:THFK52Hv/cHectZxYkTljBhvioK9Fd6NDhCO7dgKCjY=
