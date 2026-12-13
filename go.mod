@@ -31,8 +31,8 @@ require (
 	github.com/lithammer/fuzzysearch v1.1.9
 	github.com/luthermonson/go-proxmox v0.12.0
 	github.com/moby/buildkit v0.35.1
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 	github.com/opencontainers/go-digest v1.0.0
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/spf13/cobra v1.10.2
