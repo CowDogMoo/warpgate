@@ -29,7 +29,7 @@ permissions:
 jobs:
   go-ci:
     name: Tests
-    uses: CowDogMoo/renovate-config/.github/workflows/go-ci.yaml@da66a3157d66a4f74245758dba56e2864914ddf9 # main
+    uses: CowDogMoo/renovate-config/.github/workflows/go-ci.yaml@bbfb0f3b69dbe6eb8f6f9175d4fb8b1f08858ad8 # main
     permissions:
       contents: read
     with:
