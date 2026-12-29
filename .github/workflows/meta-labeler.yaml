@@ -1,7 +1,8 @@
 ---
 name: "Labeler"
 on:
-  pull_request_target:
+  # GitHub Actions blocks pull_request_target by default in public repos.
+  pull_request:
     branches: ["main"]
     types: ["opened", "synchronize"]
 
@@ -12,6 +13,7 @@ permissions:
 jobs:
   labeler:
     name: Labeler
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - name: Generate Token
